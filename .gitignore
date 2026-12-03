@@ -1,0 +1,18 @@
+.venv/
+.env
+work/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Spartacus/
+Assignment2_COMP_580/
+logs/
+results_nov24/
+NOTES.md
+plan.md
+Assignment_2_480_580_Fall2026.pdf
+# outputs and report, kept locally only
+report/
+figures/
+results/
+analysis/*.json
